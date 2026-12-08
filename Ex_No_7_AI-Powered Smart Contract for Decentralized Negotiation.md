@@ -1,4 +1,6 @@
 # Experiment 7: AI-Powered Smart Contract for Decentralized Negotiation
+# NAME:NITHIN KAVI A R
+# REG.NO:212225040286
 # Aim:
 # To create a smart contract that integrates AI logic for automated negotiation in decentralized commerce. The contract adjusts price and conditions dynamically based on real-time market trends using an on-chain AI model.
 
@@ -106,15 +108,20 @@ If the offer is too low, the contract suggests a counteroffer.
 
 # High-Level Overview:
 First-of-its-kind AI-powered pricing contract.
+<img width="794" height="401" alt="Screenshot 2026-12-08 220044" src="https://github.com/user-attachments/assets/f4835f84-3b02-4325-be41-e0a3ddaac31c" />
 
 
 Mimics real-world price negotiations using dynamic on-chain pricing.
+<img width="632" height="320" alt="Screenshot 2026-12-08 220229" src="https://github.com/user-attachments/assets/20ed6da2-afaf-472b-9002-6529a2658850" />
 
 
 Can be extended to AI oracles for real-time market data.
+<img width="635" height="319" alt="Screenshot 2026-12-08 220302" src="https://github.com/user-attachments/assets/1d22f2b3-a63b-4a10-a91a-e6930ab44796" />
 
 
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
+<img width="634" height="338" alt="Screenshot 2026-12-08 220315" src="https://github.com/user-attachments/assets/336a171d-d4b6-4f45-8738-b0356f936af6" />
+
 
 # RESULT:
 
